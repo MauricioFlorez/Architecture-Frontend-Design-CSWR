@@ -56,7 +56,7 @@ A stream orchestrator runs outside Angular's zone.js, buffering events and flush
 
 LLM-generated content never touches the DOM as raw HTML. Markdown is parsed to an AST, filtered (no scripts, no event handlers, no iframes), rendered to HTML, then passed through DOMPurify — double sanitization. Structured tool output renders through typed Angular components (currency, date, number, text) — unrecognized types default to plain text. CSP (`script-src 'self'`, no inline scripts, no `eval()`) is the final boundary.
 
-> Implementation reference: `TODO: safe-markdown-renderer implementation`
+> For more details, please check the [safe-markdown-renderer implementation](/src/lib/ai-component-kit/rendering).
 
 ### Trust & Provenance Layer
 
