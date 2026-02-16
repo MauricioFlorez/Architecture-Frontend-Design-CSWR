@@ -6,6 +6,9 @@
 
 A large modular Angular monolith serving a multi-tenant SaaS platform for global firms in regulated industries. The system supports embedded microfrontends for newer capabilities, a shared internal design system, and a mix of legacy Angular patterns alongside modern reactive and state-driven approaches. REST-based APIs form the backbone, with emerging streaming endpoints for AI use cases.
 
+> **_NOTE:_** I strongly encourage you to check the [high level architecture diagram](/diagrams/01-high-level-architecture.md) and support [diagrams](/diagrams) for a more detailed explanation of the architecture.
+
+
 ### Platform Shell & Primitives
 
 The platform shell resolves foundational context at bootstrap — before any module or MFE mounts — as immutable state available to the entire component tree. Without this, cross-cutting concerns fragment across modules, leading to data leakage and compliance violations.
